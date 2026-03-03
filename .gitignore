@@ -1,0 +1,37 @@
+# ── Runtime state (ephemeral, machine-specific) ──
+backups/
+cache/
+debug/
+downloads/
+file-history/
+history.jsonl
+ide/
+paste-cache/
+plans/
+session-env/
+shell-snapshots/
+tasks/
+telemetry/
+todos/
+statsig/
+stats-cache.json
+mcp-needs-auth-cache.json
+.claude.json
+.claude.json.backup
+
+# ── Plugins (cache is regenerated on install, marketplaces are cloned repos) ──
+plugins/cache/
+plugins/marketplaces/
+plugins/repos/
+plugins/blocklist.json
+plugins/install-counts-cache.json
+
+# ── Projects (per-machine auto-memory and tool results) ──
+projects/
+
+# ── Codacy runtime ──
+.codacy/logs/
+
+# ── Copilot/GitHub generated instructions ──
+.github/copilot-instructions.md
+.github/instructions/codacy.instructions.md

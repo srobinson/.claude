@@ -1,0 +1,16 @@
+{
+    "description": "Ralph Loop plugin stop hook for self-referential loops",
+    "hooks": {
+        "PreToolUse": [
+            {
+                "matcher": "Read|Write|Edit|Grep|Glob",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "/Users/alphab/Dev/LLM/DEV/TMP/nancy/skills/check-directives/check-directives.sh"
+                    }
+                ]
+            }
+        ]
+    }
+}

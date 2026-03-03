@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "plugins": {
+    "typescript-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/alphab/.claude/plugins/cache/claude-plugins-official/typescript-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2025-12-22T16:34:22.820Z",
+        "lastUpdated": "2025-12-22T16:34:22.820Z"
+      }
+    ],
+    "rust-analyzer-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/alphab/.claude/plugins/cache/claude-plugins-official/rust-analyzer-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-02-21T15:40:17.307Z",
+        "lastUpdated": "2026-02-21T15:40:17.307Z",
+        "gitCommitSha": "aa296ec81e8ccb49c9784f167c2c0aa625a86cec"
+      }
+    ],
+    "helioy-tools@helioy": [
+      {
+        "scope": "user",
+        "installPath": "/Users/alphab/.claude/plugins/cache/helioy/helioy-tools/0.1.0",
+        "version": "0.1.0",
+        "installedAt": "2026-03-03T13:19:39.223Z",
+        "lastUpdated": "2026-03-03T13:19:39.223Z",
+        "gitCommitSha": "6b8dbe354b3268126f327a70d392221efe61432f"
+      }
+    ]
+  }
+}
